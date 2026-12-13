@@ -1,0 +1,17 @@
+[project]
+name = "review-insights"
+version = "0.1.0"
+description = "Turn player reviews into a verified weekly report, and measure whether the team uses it."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+fetch = ["google-play-scraper>=1.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+review-insights = "review_insights.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
